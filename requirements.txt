@@ -1,0 +1,10 @@
+flask
+streamlit
+langchain
+langchain-community
+langchain-text-splitters
+chromadb
+pypdf
+requests
+python-dotenv
+
